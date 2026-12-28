@@ -1,5 +1,8 @@
 # Bozkır Havzası Kaman: Arkeoloji, Coğrafya ve Yerel Hafıza Monografisi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![Veri & Sistem Doğrulama CI](https://github.com/arch-yunus/bozkir-havzasi-kaman/actions/workflows/validate-and-test.yml/badge.svg)](https://github.com/arch-yunus/bozkir-havzasi-kaman/actions/workflows/validate-and-test.yml)
 [![Lisans: CC BY-SA 4.0](https://img.shields.io/badge/Lisans-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Veri Formatı: GeoJSON & CSV](https://img.shields.io/badge/CBS%20Veri-WGS84%20GeoJSON%20%7C%20CSV-blue.svg)](05_gorsel_ve_kartografik_arsiv/haritalar/)
